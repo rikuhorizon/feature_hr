@@ -1,0 +1,34 @@
+name: fas_68
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  pdf: ^3.10.8
+  file_picker: ^8.0.0
+  printing: ^5.12.0
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.3
+  supabase_flutter: ^2.18.0 # เพิ่มตัวนี้
+  flutter_dotenv: ^6.0.1
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - .env
+    - assets/logo_faculty.png
